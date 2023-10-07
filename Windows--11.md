@@ -14,7 +14,7 @@ Let's start by highlighting these exciting features Windows 11 Brings to the gat
 2. **Snap Layouts**, _Your Multitasking Maestro_
 > Snap Layouts in Windows 11 are your multitasking maestro, orchestrating a symphony of productivity. It's like having a personal conductor for your open windows, ensuring every task hits the right note. 📸 
 
-3. **Microsoft Teams Integration, _Your Cosmic Collaboration Hub_ 🔮 ☪️ ☄️ 
+3. **Microsoft Teams Integration**, _Your Cosmic Collaboration Hub_ 🔮 ☪️ ☄️ 
 > Windows 11 launches you into the cosmos of collaboration with seamless Microsoft Teams integration. It's like teleporting to a virtual conference room in a sci-fi adventure, where teamwork knows no bounds. (We work as a Team, and we build together that way 🧑‍💻)
 
 Again... The Not-So-Good:
