@@ -1,0 +1,6 @@
+Developed concurrently as the MS-DOS-based operating system, Windows 3.1 NT was very different from the consumer version of Windows 3.1. While both versions of Windows had a similar appearance on screen, the NT operating environment that worked below the surface was unique. Microsoft had originally meant for the operating system to be called OS/2 NT as it was originally being developed as part of the OS/2 project with IBM. After that relationship failed, it was renamed Windows NT and released in 1993, according to IT Pro Today.
+
+Windows NT was never supposed to be Windows at all. According to a 20 year retrospective on the Register, the breaking of the relationship with IBM is the turning point that birthed NT as a stand-alone version of Windows. Microsoft wanted NT to be its core desktop operating system, but it was not ready for primetime and Microsoft reserved it for servers and enterprise users who ran machines that could take advantage of the 32-bit architecture.
+
+NT became the standard for IT professionals and found widespread adoption among corporate users. The underlying operating environment would continue to be expanded over the years and would later become crucial to the evolution of the Windows operating system as a whole.
+
