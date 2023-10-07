@@ -4,4 +4,3 @@ Win95 brought changes that defined how computers would work up until today. It w
 
 If Windows 3.1 was the operating system that opened up the world of computers for millions, Win95 opened it up for billions. Shortly after its release, Windows computers could be found everywhere in homes and in businesses, further transforming the world into a connected one.
 
-Read More: https://www.slashgear.com/826508/the-transformation-of-microsoft-windows-from-1985-to-2022/
