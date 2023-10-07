@@ -9,7 +9,7 @@ By then the Criticism this OS received was sure worth the learning curve.
 
 This was the version Windows Included some of these features:
 
-Metro UI: Touch-Centric interface allowing for a better experience on their mobile devices, and aimed to have more of a __unified__ experience across the different devices
+Metro UI: Touch-Centric interface allowing for a better experience on their mobile devices, and aimed to have more of a __unified__ experience across the different devices which ended up working against them. 
 
-Windows Store: 🤣, When Windows decided to have an App Store (Cuz, apple got their app store heuhue), allowing users to install apps directly from the store. While it was introduced to encourage app development, it lacked a robust app ecosystem compared to its competitors, iOS and Android.
+Windows Store: 🤣, When Windows decided to have an App Store (Cuz, apple got their app store huehue), allowing users to install apps directly from the store. While it was introduced to encourage app development, it lacked a robust app ecosystem compared to its competitors, iOS and Android.
 
