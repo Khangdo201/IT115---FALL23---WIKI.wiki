@@ -4,10 +4,11 @@
 
 The most significant criticism revolved around the radical change in the UI. Because of introducing Metro UI with a Start screen featuring live tiles instead of the traditional start menu, made it more difficult for users to get along with. 
 > That Windows 8 Menu though.... It was good that later in the versions they brought it back so you could choose which start menu you wanted. 
+
 This removal of the start menu made users finding this new adjustment an inconvenience instead of a benefit. **NEVER GET RID OF THE START MENU!!!**
 > By then the Criticism this OS received was sure worth the learning curve.
 
-This was the version Windows Included some of these features:
+These are some of the _poppin’_ features Microsoft included in Windows 8
 
 Metro UI: Touch-Centric interface allowing for a better experience on their mobile devices, and aimed to have more of a __unified__ experience across the different devices which ended up working against them. 
 
