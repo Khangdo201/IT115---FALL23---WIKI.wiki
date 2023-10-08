@@ -1,5 +1,4 @@
-# 2021
-POP THE CHAMPAGNE BOTTLES WINDOWS 11 IN THE HOUSE!!!! Microsoft officially Opened this Window to the public October 4, 2021 at EXACLTY...  2PM 🤣 
+**POP THE CHAMPAGNE BOTTLES WINDOWS 11 IN THE HOUSE!!!! Microsoft officially Opened this Window to the public October 4, 2021 at EXACLTY...  2PM 🤣**
 
 ## Just as we start getting used to Windows 10
 Windows 11 just comes through with certain features that really makes it branch into it's own persona. like Vista, and 7, 11 Really has its own sense of unique "Individuality" if I may say. 🤐 ANYWAYS, Here are some features with this release of Windows 11:
