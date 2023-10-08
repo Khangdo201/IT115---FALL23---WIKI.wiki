@@ -1,7 +1,4 @@
-# 2015
 ***Windows 10: The OS That Brought Back the Start Menu and Threw a Cortana Party!***
-
-
 ## THE OFFICIAL RETURN OF THE START MENU 💯 💯 💯  
 
 Ladies and gentlemen, the Start Menu is back in town! Windows 10 resurrected the beloved Start Menu from the grave, much to the relief of Windows 8 survivors. With the release of 10, Windows included these features
@@ -21,10 +18,13 @@ With ALL great updates, there is the Not-So-Great parts about it; INCLUDING but 
 1. **Forced Updates**
 > Windows 10 brought us 'Windows as a Service' - fancy jargon for mandatory updates. While keeping your PC up-to-date is crucial, some users felt like their computer had a mind of its own. It's like having a houseguest who rearranges your furniture without asking.
 
-2. **Privacy Concerns** 
+2. **Privacy Concerns** 🕵️ 🔬 🧐 
 > Windows 10 raised eyebrows with its data collection practices. It's like your computer suddenly became a chatty neighbor, sharing more about you than you'd like. Users had to dive deep into settings to protect their digital privacy.
 
 3. **App Store Gap**
 > Because Apple was WAYYYYYYY ahead of that "app game" and the Windows Store was a nice addition, it didn't quite have the app selection of its competitors. It's like going to a supermarket and finding the shelves half-empty. You'd love to see more options."
 
 **OVERALL**, Windows 10 – the operating system that brought back the Start Menu and introduced Cortana, Continuum, and a cool new browser. It had its quirks, but it also offered some much-needed upgrades. It's like your favorite comfort food with a dash of adventure - a mix of the old and the new
+
+
+![Meme of Windows 10 forcing updates on their users](https://th.bing.com/th/id/OIP.623XAcnw_MAH_RAC7LVUHgHaEo?w=282&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7)
