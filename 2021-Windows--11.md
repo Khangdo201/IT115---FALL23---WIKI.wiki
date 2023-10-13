@@ -16,6 +16,9 @@ Let's start by highlighting these exciting features Windows 11 Brings to the gat
 3. **Microsoft Teams Integration**, _Your Cosmic Collaboration Hub_ 🔮 ☪️ ☄️ 
 > Windows 11 launches you into the cosmos of collaboration with seamless Microsoft Teams integration. It's like teleporting to a virtual conference room in a sci-fi adventure, where teamwork knows no bounds. (We work as a Team, and we build together that way 🧑‍💻)
 
+4. Windows 11 Widgets
+> Widgets are making a comeback! Apple bolstered widgets in iOS 14 and iPadOS 15, and Microsoft dabbled in bringing back desktop widgets with the News and Interests panel in Windows 10. But Windows 11 widgets further the idea. The new widgets deliver a personalized feed of news, weather, traffic, sports, and stock market data, powered by AI for customization and Edge for rendering. Later updates will let you expand the Widgets panel to fill the whole screen, and third-party content providers will be able to take advantage of this new feature.
+
 Again... The Not-So-Good:
 
 1. System Requirements Drama
