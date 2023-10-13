@@ -21,6 +21,8 @@ Windows is probably the most consequential software ever created. It for nearly 
 
 In the early 1980s, Bill Gates and his software company, Microsoft, already held a huge market share of the operating systems run on desktop computers, MS-DOS, often shortened to DOS. DOS was a capable operating system, but its structure was text-based and required users to know at least some basics to run it. Most functions were text-only and programs often needed some basic understanding of DOS programming to be useful to the average user.
 
+[Are you an Idiot?!](https://pictures.abebooks.com/isbn/9780789724076-us.jpg)
+
 The development of Windows brought about a fundamental change in how we interact with these computers and lowered the learning curve to using one right out of the box. The mouse and graphical user interface, or GUI, opened up a world of opportunity for the less savvy computer user, numerous in the pre-internet era. While Windows is by no means the only GUI-based operating system, it was and is the most widespread operating system in use. Bill Gates helped to usher in an era of widespread adoption of the desktop computer and much has changed in the years since. Windows has evolved and been updated every few years and a look at each release version shows the transformation of Windows 1985-2022.
 
 > Bill Gates and his team at Microsoft envisioned a GUI-based operating system for IBM-compatible computers. During the development phase, they decided to rename the project, and "Windows" was born. Windows 1.0 was officially released in 1985.
