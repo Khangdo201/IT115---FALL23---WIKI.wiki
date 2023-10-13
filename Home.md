@@ -6,6 +6,7 @@ _Group Info:_
 * [Khang](https://github.com/Khangdo201)
 * [Mike](https://github.com/iggregiee)
 * [Lynette who deserves 0 credit for this excellent research wiki so far 10.12](https://github/Mysticgwen)
+* [Rene](https://github.com/ReneMunozH)
 
 Here are some resources for Editing the topic page on Wiki:
 [Basic Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
