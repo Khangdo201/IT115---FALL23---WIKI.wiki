@@ -12,7 +12,7 @@ Here are some resources for Editing the topic page on Wiki:
 [Basic Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
 
 
-***Today we will present to you " The Evolution Of Microsoft Windows ".*** 🖥️ 🪟 🖱️ 🤓 
+***Today we will present to you " The Evolution Of Microsoft Windows ".*** 
 
 ![Microsoft Logo](https://th.bing.com/th/id/OIP.ynBOiidxv0ip7LqO4aFwxQHaDU?pid=ImgDet&rs=1)
 
