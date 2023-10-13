@@ -1,4 +1,4 @@
-Welcome to the IT115---FALL23---WIKI wiki! **Thank you to Khang for hosting the repo for the group assignment!**
+Welcome to the IT115---FALL23---WIKI wiki! **Thank you to Khang for hosting the repo for the group assignment! And Mike for the added instruction & screen sharing!**
 
 
 _Group Info:_
