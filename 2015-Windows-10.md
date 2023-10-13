@@ -14,10 +14,10 @@ Ladies and gentlemen, the Start Menu is back in town! Windows 10 resurrected the
 > Microsoft Edge, the shiny new web browser, made its debut. It promised faster speeds, improved security, and even a digital doodling feature. A browser so cool, you might want to consider using it to explore the web, not just download Chrome. 🤮 
 
 4. **Multiple desktops and Task view**
-Instead of keeping everything open on the same desktop, you can move some of your windows to a virtual desktop to get them out of the way. And the new Task view feature makes it easy to manage all of your open windows.
+> Instead of keeping everything open on the same desktop, you can move some of your windows to a virtual desktop to get them out of the way. And the new Task view feature makes it easy to manage all of your open windows.
 
 5. **Action Center**
-The new Action Center is pretty different from previous versions of Windows. For example, it's been expanded to let you access frequently used settings, such as Wi-Fi connectivity and tablet mode. It's also where you'll see important notifications, so if your computer receives an update you'll get a notification about it here.
+> The new Action Center is pretty different from previous versions of Windows. For example, it's been expanded to let you access frequently used settings, such as Wi-Fi connectivity and tablet mode. It's also where you'll see important notifications, so if your computer receives an update you'll get a notification about it here.
 
 With ALL great updates, there is the Not-So-Great parts about it; INCLUDING but not limited to:
 
