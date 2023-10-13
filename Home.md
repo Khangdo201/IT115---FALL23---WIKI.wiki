@@ -14,8 +14,6 @@ Here are some resources for Editing the topic page on Wiki:
 
 ***Today we will present to you " The Evolution Of Microsoft Windows ".*** 🖥️ 🪟 🖱️ 🤓 
 
-![Picture of the load screen of Windows 1](https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photos/6685181/122984d44fad5c7263.png)
-
 ## First, here is a general introduction of Microsoft Windows:
 Windows is probably the most consequential software ever created. It for nearly four decades, it has run the computers that we use to learn, create, defend our country, heal the sick, and look at funny cat pictures. Windows has been the dominant operating system the world over for most of its history.
 
